@@ -2,8 +2,8 @@
 
 [![Crates.io](https://img.shields.io/crates/v/rustier.svg)](https://crates.io/crates/rustier)
 [![Docs.rs](https://docs.rs/rustier/badge.svg)](https://docs.rs/rustier)
-[![CI](https://github.com/gatorcse/rustier/actions/workflows/ci.yml/badge.svg)](https://github.com/gatorcse/rustier/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/gatorcse/rustier/blob/main/LICENSE)
+[![CI](https://github.com/crateandjar/rustier/actions/workflows/ci.yml/badge.svg)](https://github.com/crateandjar/rustier/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/crateandjar/rustier/blob/main/LICENSE)
 
 Async Maven dependency resolution, artifact fetching, and Coursier `v1`-compatible disk caching in Rust, ported from [Coursier](https://github.com/coursier/coursier) (`v2.1.27`).
 
@@ -185,6 +185,6 @@ mise run publish-dry-run
 
 ## License & Attribution
 
-Licensed under the [Apache License, Version 2.0](https://github.com/gatorcse/rustier/blob/main/LICENSE).
+Licensed under the [Apache License, Version 2.0](https://github.com/crateandjar/rustier/blob/main/LICENSE).
 
-Rustier is a Rust port derived from [Coursier](https://github.com/coursier/coursier) (`v2.1.27`) and [coursier/versions](https://github.com/coursier/versions) (`v0.7.0`), both licensed under the Apache License, Version 2.0. See [NOTICE](https://github.com/gatorcse/rustier/blob/main/NOTICE) for details.
+Rustier is a Rust port derived from [Coursier](https://github.com/coursier/coursier) (`v2.1.27`) and [coursier/versions](https://github.com/coursier/versions) (`v0.7.0`), both licensed under the Apache License, Version 2.0. See [NOTICE](https://github.com/crateandjar/rustier/blob/main/NOTICE) for details.

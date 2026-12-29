@@ -22,4 +22,4 @@ assert_eq!(cache.location(), Path::new("/tmp/rustier-cache"));
 
 ## License
 
-Licensed under the [Apache License, Version 2.0](https://github.com/gatorcse/rustier/blob/main/LICENSE).
+Licensed under the [Apache License, Version 2.0](https://github.com/crateandjar/rustier/blob/main/LICENSE).
