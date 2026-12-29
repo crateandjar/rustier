@@ -1,6 +1,6 @@
 # Portable graph validation
 
-Rustier [6C](https://github.com/gatorcse/rustier/pull/89) read the same graph
+Rustier [6C](https://github.com/crateandjar/rustier/pull/89) read the same graph
 evidence as 6B across **300 independent contexts**. The consumer can keep its
 existing encoding and adopt the new offline queries independently. Ordinary
 fetches still require no lock feature, persisted graph or serialization.
